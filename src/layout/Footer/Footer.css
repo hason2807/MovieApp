@@ -1,0 +1,30 @@
+/* Next Page */
+.next-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.next-btn {
+  background: #ffb43a;
+  padding: 12px 20px;
+  color: #fcfeff;
+  font-weight: 500;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.next-btn:hover {
+  background: hsl(37, 94%, 57%);
+  transform: scale(1.1);
+}
+
+/* Copyright */
+.copyright {
+  text-align: center;
+  padding: 20px;
+  color: #fcfeff;
+  opacity: 0.9;
+}
